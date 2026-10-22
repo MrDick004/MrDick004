@@ -46,6 +46,7 @@
 - [Node.js 18](https://github.com/Alex313031/node18-win7)
 - [Mxe](https://github.com/jpsdr/mxe-Windows-7)
 - [Go](https://github.com/thongtech/go-legacy-win7/)
+- [x64dbg](https://www.patreon.com/Alan_A/posts/x64dbg-2025-mar-162306454)
 
 ### <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.hdqwalls.com%2Fdownload%2Fnvidia-brand-logo-2-2932x2932.jpg&f=1&nofb=1&ipt=d9da06e1cb409103dbc0c7c573abba68f5d0d4d7bb6edb69409813f361f432a1" width="32"></img>&nbsp; Driver Nvidia
 - [Driver Nvidia](https://icedrive.net/s/x3iRyTB1TVZX4NQaTxB6z13XZvSu)
@@ -69,6 +70,7 @@
 - [Steam CMD (Alternativa a steam)](https://developer.valvesoftware.com/wiki/SteamCMD#Windows) (inserire -overrideminos al collegamento del file exe)
 - [Heroic Games Launcher](https://github.com/adeii/supermium-portable/releases/tag/H218)
 - [Steam Beta](https://w7revived.chefkiss.dev/steam/)
+- [Patch Giochi](https://www.patreon.com/cw/Alan_A)
 
 ### <img src="http://www.pngall.com/wp-content/uploads/2016/06/Virus-Transparent.png" width="32"></img>&nbsp; Antivirus 
 - [~~Microsoft Security Essentials~~ (🔴 Rimosso da Microsoft)](https://www.microsoft.com/en-us/download/details.aspx?id=29942&lc=1033) --> [Link alternativo](https://github.com/MrDick004/Snippets/blob/main/WIN7/MSEInstall.exe)
