@@ -22,6 +22,7 @@
 
 ### <img src="https://github.com/Alex313031/Thorium/raw/refs/heads/main/logos/STAGING/electron.svg" width="32"></img>&nbsp; Electron
 - [Alex313031/electron-win7](https://github.com/Alex313031/electron-win7)
+- [Alex313031/electron-legacy](https://github.com/Alex313031/electron-legacy/tree/alex)
 - [win32ss/supermium-electron](https://github.com/win32ss/supermium-electron)
 - [adeii/supermium-portable](https://github.com/adeii/supermium-portable/releases/tag/E29)
 - [e3kskoy7wqk/Electron-for-windows-7](https://github.com/e3kskoy7wqk/Electron-for-windows-7)
